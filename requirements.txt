@@ -1,0 +1,8 @@
+python-multipart
+fastapi
+uvicorn[standard]
+pandas>=1.5.0
+matplotlib>=3.6.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+tensorflow>=2.10.0
